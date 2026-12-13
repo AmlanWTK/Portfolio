@@ -4,14 +4,14 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <meta http-equiv="X-UA-Compatible" content="IE=edge" />
-  <title>Amlan Sarkar — Full Stack &amp; Backend Engineer</title>
-  <meta name="description" content="Amlan Sarkar is a Computer Science &amp; Engineering graduate of KUET and a full-stack engineer working on Go and TypeScript backends, applied-AI systems, and Flutter apps. Explore my projects, skills, and get in touch." />
+  <title>Amlan Sarkar — Full Stack Engineer &amp; AI Researcher</title>
+  <meta name="description" content="Amlan Sarkar is a Computer Science &amp; Engineering graduate of KUET and a full-stack engineer working on Go and TypeScript backends, applied-AI systems, and Flutter apps. Seven conference papers presented in 2026 on medical imaging, EEG and applied ML. Explore my research, projects, and skills." />
   <meta name="keywords" content="Amlan Sarkar, Full Stack Developer, Backend Engineer, Go Developer, TypeScript, Next.js, FastAPI, Flutter Developer, Applied AI, RAG, Healthcare AI, Machine Learning, PostgreSQL, Redis, Portfolio, Bangladesh, KUET" />
   <meta name="author" content="Amlan Sarkar" />
   <meta name="robots" content="index, follow" />
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://amlanwtk.github.io/Portfolio/" />
-  <meta property="og:title" content="Amlan Sarkar — Full Stack &amp; Backend Engineer" />
+  <meta property="og:title" content="Amlan Sarkar — Full Stack Engineer &amp; AI Researcher" />
   <meta property="og:description" content="KUET CSE graduate building Go and TypeScript backends, applied-AI systems, and cross-platform apps." />
   <script type="application/ld+json">
   {
@@ -195,6 +195,48 @@
     .project-tag{display:inline-flex;align-items:center;font-family:var(--font-mono);font-size:0.68rem;padding:3px 9px;border-radius:100px;border:1px solid var(--border);color:var(--text-muted);background:var(--bg-primary)}
     .in-progress-badge{font-family:var(--font-mono);font-size:0.68rem;color:var(--accent);font-weight:400;margin-left:8px;opacity:0.8}
 
+    /* RESEARCH */
+    #research{position:relative}
+    #research::before{content:'';position:absolute;inset:0;background:radial-gradient(ellipse 70% 45% at 50% 0%,rgba(94,240,200,0.07),transparent 70%);pointer-events:none}
+    #research .container{position:relative}
+    .research-head{display:flex;align-items:flex-end;justify-content:space-between;gap:2rem;flex-wrap:wrap}
+    .research-head .section-sub{margin-bottom:0;max-width:600px}
+    .research-stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;margin:2.5rem 0 3rem}
+    .research-stats .stat-card{text-align:left}
+    .research-sublabel{font-family:var(--font-mono);font-size:0.72rem;letter-spacing:0.12em;text-transform:uppercase;color:var(--text-muted);display:flex;align-items:center;gap:12px;margin:0 0 1.2rem}
+    .research-sublabel::after{content:'';flex:1;height:1px;background:var(--border)}
+    .ongoing-grid{display:grid;grid-template-columns:1fr 1fr;gap:1.5rem;margin-bottom:3.5rem}
+    .ongoing-card{background:var(--bg-surface);border:1px solid var(--border-hover);border-radius:var(--radius-lg);padding:1.6rem 1.75rem;display:flex;flex-direction:column;gap:0.8rem;transition:border-color var(--transition),transform var(--transition)}
+    .ongoing-card:hover{border-color:var(--accent);transform:translateY(-4px)}
+    .status-pill{align-self:flex-start;display:inline-flex;align-items:center;gap:7px;font-family:var(--font-mono);font-size:0.68rem;letter-spacing:0.04em;color:var(--accent);background:var(--accent-glow);border:1px solid var(--border-hover);border-radius:100px;padding:3px 11px}
+    .status-pill::before{content:'';width:6px;height:6px;border-radius:50%;background:var(--accent);animation:blink 2s infinite}
+    .ongoing-card h3{font-size:1.02rem;margin:0}
+    .ongoing-card p{font-size:0.86rem;line-height:1.75;color:var(--text-second);flex:1}
+    .ongoing-card .project-stack{margin-top:0.2rem}
+    .paper-list{display:flex;flex-direction:column;gap:1.25rem}
+    .paper-card{display:grid;grid-template-columns:220px 1fr;gap:1.6rem;background:var(--bg-surface);border:1px solid var(--border);border-radius:var(--radius-lg);padding:1.25rem;transition:border-color var(--transition),transform var(--transition);position:relative;overflow:hidden}
+    .paper-card::before{content:'';position:absolute;top:0;left:0;bottom:0;width:2px;background:linear-gradient(180deg,var(--accent),transparent);opacity:0;transition:opacity var(--transition)}
+    .paper-card:hover{border-color:var(--border-hover);transform:translateY(-3px)}
+    .paper-card:hover::before{opacity:1}
+    .paper-thumb{display:block;border-radius:var(--radius-sm);overflow:hidden;border:1px solid var(--border);background:#fff;aspect-ratio:16/10;align-self:start}
+    .paper-thumb img{width:100%;height:100%;object-fit:cover;display:block;transition:transform 0.4s ease}
+    .paper-thumb:hover img{transform:scale(1.04)}
+    .paper-body{display:flex;flex-direction:column;gap:0.5rem;min-width:0}
+    .paper-venue{font-family:var(--font-mono);font-size:0.7rem;letter-spacing:0.04em;color:var(--accent);display:flex;flex-wrap:wrap;gap:0.4rem 0.9rem}
+    .paper-venue span{color:var(--text-muted)}
+    .paper-title{font-family:var(--font-display);font-size:1.02rem;font-weight:600;color:var(--text-primary);line-height:1.4;margin:0}
+    .paper-authors{font-size:0.82rem;color:var(--text-second);line-height:1.6}
+    .paper-authors strong{color:var(--text-primary);font-weight:600;border-bottom:1px solid var(--accent)}
+    .paper-foot{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:0.8rem;margin-top:auto;padding-top:0.4rem}
+    .paper-actions{display:flex;gap:0.5rem;flex-wrap:wrap}
+    .paper-btn{display:inline-flex;align-items:center;gap:6px;padding:0.42rem 0.9rem;border-radius:8px;font-family:var(--font-mono);font-size:0.72rem;border:1px solid var(--border-hover);color:var(--text-second);text-decoration:none;transition:all var(--transition);white-space:nowrap}
+    .paper-btn:hover{border-color:var(--accent);color:var(--accent);background:var(--accent-glow)}
+    .paper-btn.primary{background:var(--accent);border-color:var(--accent);color:var(--bg-primary)}
+    .paper-btn.primary:hover{background:var(--accent-dim);border-color:var(--accent-dim);color:var(--bg-primary)}
+    .research-all{display:flex;align-items:center;justify-content:space-between;gap:1.5rem;flex-wrap:wrap;margin-top:2rem;padding:1.4rem 1.75rem;border:1px dashed var(--border-hover);border-radius:var(--radius-lg);background:var(--bg-subtle)}
+    .research-all p{font-size:0.88rem;margin:0}
+    .research-all strong{color:var(--text-primary)}
+
     /* CONTACT */
     .contact-wrapper{display:grid;grid-template-columns:1fr 1fr;gap:4rem;align-items:start;margin-top:3rem}
     .contact-tagline{font-size:0.97rem;color:var(--text-second);line-height:1.85;margin-bottom:2rem}
@@ -266,6 +308,9 @@
       .skills-columns{grid-template-columns:1fr}
       .projects-grid{grid-template-columns:1fr}
       .project-card.span-full{grid-column:1}
+      .research-stats{grid-template-columns:repeat(2,1fr)}
+      .ongoing-grid{grid-template-columns:1fr}
+      .paper-card{grid-template-columns:1fr;gap:1rem}
     }
     @media (max-width: 600px) {
       .hero-actions{align-items:center}
@@ -287,6 +332,7 @@
         Amlan<span class="nav-logo-accent">.</span>
       </a>
       <ul class="nav-links" role="list">
+        <li><a href="#research">Research</a></li>
         <li><a href="#about">About</a></li>
         <li><a href="#skills">Skills</a></li>
         <li><a href="#projects">Projects</a></li>
@@ -299,6 +345,7 @@
   </nav>
   <div class="nav-mobile" id="mobileMenu" role="dialog" aria-label="Mobile navigation">
     <ul>
+      <li><a href="#research" class="mobile-link">Research</a></li>
       <li><a href="#about" class="mobile-link">About</a></li>
       <li><a href="#skills" class="mobile-link">Skills</a></li>
       <li><a href="#projects" class="mobile-link">Projects</a></li>
@@ -316,22 +363,22 @@
         <div class="hero-left">
           <div class="hero-badge reveal">
             <span class="badge-dot" aria-hidden="true"></span>
-            Open to engineering roles &amp; collaborations
+            Open to engineering roles &amp; research collaborations
           </div>
           <p class="hero-greeting reveal reveal-delay-1">Hi there, I'm</p>
           <h1>
             <span class="hero-name reveal reveal-delay-2">Amlan Sarkar</span>
-            <span class="hero-role reveal reveal-delay-3">Full Stack Developer</span>
+            <span class="hero-role reveal reveal-delay-3">Full Stack Developer &amp; AI Researcher</span>
           </h1>
           <p class="hero-desc reveal reveal-delay-4">
-            A Computer Science &amp; Engineering graduate of KUET building backend systems and applied-AI products — Go and TypeScript services, Python ML pipelines, and the interfaces that sit on top of them.
+            A Computer Science &amp; Engineering graduate of KUET building backend systems and applied-AI products — Go and TypeScript services, Python ML pipelines, and the interfaces that sit on top of them. Seven conference papers presented in 2026 across medical imaging, EEG, and applied machine learning.
           </p>
           <div class="hero-actions reveal reveal-delay-5">
-            <a href="#projects" class="btn btn-primary">
-              View my work
+            <a href="#research" class="btn btn-primary">
+              Explore my research
               <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
             </a>
-            <a href="#contact" class="btn btn-outline">Get in touch</a>
+            <a href="#projects" class="btn btn-outline">View projects</a>
             <!-- ✅ NEW: Download CV button -->
             <a href="Amlan_Sarkar_Full_Stack_Developer.pdf" download="Amlan_Sarkar_Full_Stack_Developer.pdf" class="btn btn-cv" aria-label="Download Amlan Sarkar's resume PDF">
               <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
@@ -360,6 +407,179 @@
       </div>
     </div>
   </section>
+
+  <!-- RESEARCH -->
+  <section id="research" class="section" aria-label="Research and publications by Amlan Sarkar">
+    <div class="container">
+      <p class="section-label reveal">Research &amp; publications</p>
+      <div class="research-head">
+        <div>
+          <h2 class="reveal reveal-delay-1">Research</h2>
+          <p class="section-sub reveal reveal-delay-2">Applied machine learning where being wrong is expensive — medical imaging, EEG, and signal processing — with a habit of checking whether published results actually hold up. Every certificate below is downloadable.</p>
+        </div>
+        <a href="certificates/Amlan_Sarkar_Research_Certificates.zip" download class="btn btn-primary reveal reveal-delay-2"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg> Download all certificates</a>
+      </div>
+
+      <div class="research-stats">
+        <div class="stat-card reveal"><div class="stat-num">7</div><div class="stat-label">Conference papers presented in 2026</div></div>
+        <div class="stat-card reveal reveal-delay-1"><div class="stat-num">3</div><div class="stat-label">International conferences</div></div>
+        <div class="stat-card reveal reveal-delay-2"><div class="stat-num">5</div><div class="stat-label">Papers at IEEE TEMSMET 2026</div></div>
+        <div class="stat-card reveal reveal-delay-3"><div class="stat-num">2</div><div class="stat-label">Manuscripts under review</div></div>
+      </div>
+
+      <p class="research-sublabel reveal">Under review</p>
+      <div class="ongoing-grid">
+        <div class="ongoing-card reveal">
+          <span class="status-pill">Under review · IEEE JBHI</span>
+          <h3>MRI-RobustSeg — does physics-based MRI augmentation really help?</h3>
+          <p>A reported +0.047 Dice gain from physics-based augmentation, taken apart. Roughly +0.032 of it was training budget. Under a controlled protocol across 10 model pairs the augmentation <em>costs</em> 0.006 whole-tumour Dice (95% CI [−0.008, −0.004], p = 1.2e-4, 0 of 10 pairs positive), and the deficit holds on 895 out-of-distribution subjects.</p>
+          <div class="paper-foot">
+            <div class="project-stack"><span class="project-tag">Brain MRI</span><span class="project-tag">Segmentation</span><span class="project-tag">Reproducibility</span></div>
+            <a class="paper-btn" href="https://github.com/AmlanWTK/MRI-RobustSeg" target="_blank" rel="noopener noreferrer"><svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.477 2 2 6.477 2 12c0 4.418 2.865 8.167 6.839 9.49.5.092.682-.217.682-.482 0-.237-.009-.866-.013-1.7-2.782.603-3.369-1.34-3.369-1.34-.454-1.156-1.11-1.462-1.11-1.462-.908-.62.069-.608.069-.608 1.003.07 1.531 1.03 1.531 1.03.892 1.529 2.341 1.087 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.11-4.555-4.943 0-1.091.39-1.984 1.029-2.683-.103-.253-.446-1.27.098-2.647 0 0 .84-.268 2.75 1.026A9.564 9.564 0 0 1 12 6.845c.85.004 1.705.114 2.504.336 1.909-1.294 2.748-1.026 2.748-1.026.546 1.377.202 2.394.1 2.647.64.699 1.028 1.592 1.028 2.683 0 3.842-2.337 4.687-4.565 4.935.359.309.678.919.678 1.852 0 1.336-.012 2.415-.012 2.743 0 .267.18.578.688.48C19.138 20.163 22 16.418 22 12c0-5.523-4.477-10-10-10z"/></svg> Code</a>
+          </div>
+        </div>
+        <div class="ongoing-card reveal reveal-delay-1">
+          <span class="status-pill">Submitted · ICASSP 2027</span>
+          <h3>neuro-or-noise — is gamma-band EEG measuring depression, or muscle?</h3>
+          <p>A reproduction and artifact audit of a published 99.6%-accuracy depression-from-EEG claim, built to separate neural signal from EMG and impedance artifacts using subject-wise validation.</p>
+          <div class="paper-foot">
+            <div class="project-stack"><span class="project-tag">EEG</span><span class="project-tag">MNE</span><span class="project-tag">Artifact Auditing</span></div>
+            <a class="paper-btn" href="https://github.com/AmlanWTK/neuro-or-noise" target="_blank" rel="noopener noreferrer"><svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.477 2 2 6.477 2 12c0 4.418 2.865 8.167 6.839 9.49.5.092.682-.217.682-.482 0-.237-.009-.866-.013-1.7-2.782.603-3.369-1.34-3.369-1.34-.454-1.156-1.11-1.462-1.11-1.462-.908-.62.069-.608.069-.608 1.003.07 1.531 1.03 1.531 1.03.892 1.529 2.341 1.087 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.11-4.555-4.943 0-1.091.39-1.984 1.029-2.683-.103-.253-.446-1.27.098-2.647 0 0 .84-.268 2.75 1.026A9.564 9.564 0 0 1 12 6.845c.85.004 1.705.114 2.504.336 1.909-1.294 2.748-1.026 2.748-1.026.546 1.377.202 2.394.1 2.647.64.699 1.028 1.592 1.028 2.683 0 3.842-2.337 4.687-4.565 4.935.359.309.678.919.678 1.852 0 1.336-.012 2.415-.012 2.743 0 .267.18.578.688.48C19.138 20.163 22 16.418 22 12c0-5.523-4.477-10-10-10z"/></svg> Code</a>
+          </div>
+        </div>
+      </div>
+
+      <p class="research-sublabel reveal">Presented papers</p>
+      <div class="paper-list">
+        <article class="paper-card reveal">
+          <a class="paper-thumb" href="certificates/ICECE-2026_BandCheck-EEG_Certificate.pdf" target="_blank" rel="noopener" aria-label="Open certificate for BandCheck: Passband, Protocol and Artifact Diagnostics for Band-Specific EEG Classification Claims">
+            <img src="certificates/previews/ICECE-2026_BandCheck-EEG_Certificate.jpg" alt="Certificate of presentation — ICECE 2026" loading="lazy" width="600" height="375" />
+          </a>
+          <div class="paper-body">
+            <div class="paper-venue">ICECE 2026 <span>10–12 Dec 2026</span> <span>BUET, Dhaka, Bangladesh</span> <span>Paper ID 360 · IEEE Bangladesh Section technical co-sponsor</span></div>
+            <h3 class="paper-title">BandCheck: Passband, Protocol and Artifact Diagnostics for Band-Specific EEG Classification Claims</h3>
+            <p class="paper-authors">Presented by <strong>Amlan Sarkar</strong></p>
+            <div class="paper-foot">
+              <div class="project-stack"><span class="project-tag">EEG</span><span class="project-tag">Signal Processing</span><span class="project-tag">Reproducibility</span><span class="project-tag">Artifact Auditing</span></div>
+              <div class="paper-actions">
+                <a class="paper-btn" href="certificates/ICECE-2026_BandCheck-EEG_Certificate.pdf" target="_blank" rel="noopener"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg> View</a>
+                <a class="paper-btn primary" href="certificates/ICECE-2026_BandCheck-EEG_Certificate.pdf" download><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg> Certificate</a>
+              </div>
+            </div>
+          </div>
+        </article>
+        <article class="paper-card reveal reveal-delay-1">
+          <a class="paper-thumb" href="certificates/TEMSMET-2026_Bone-Fracture-Diagnosis_Certificate.pdf" target="_blank" rel="noopener" aria-label="Open certificate for Explainable Deep Learning for Bone Fracture Diagnosis in X-Ray Scans">
+            <img src="certificates/previews/TEMSMET-2026_Bone-Fracture-Diagnosis_Certificate.jpg" alt="Certificate of presentation — IEEE TEMSMET 2026" loading="lazy" width="600" height="375" />
+          </a>
+          <div class="paper-body">
+            <div class="paper-venue">IEEE TEMSMET 2026 <span>29–30 Oct 2026</span> <span>Symbiosis International University, Hyderabad</span> <span>Paper 1085</span></div>
+            <h3 class="paper-title">Explainable Deep Learning for Bone Fracture Diagnosis in X-Ray Scans</h3>
+            <p class="paper-authors">Mridul Sikder, Dipan Baral, <strong>Amlan Sarkar</strong>, Sayon Chakraborty</p>
+            <div class="paper-foot">
+              <div class="project-stack"><span class="project-tag">Explainable AI</span><span class="project-tag">Medical Imaging</span><span class="project-tag">X-Ray</span><span class="project-tag">Deep Learning</span></div>
+              <div class="paper-actions">
+                <a class="paper-btn" href="certificates/TEMSMET-2026_Bone-Fracture-Diagnosis_Certificate.pdf" target="_blank" rel="noopener"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg> View</a>
+                <a class="paper-btn primary" href="certificates/TEMSMET-2026_Bone-Fracture-Diagnosis_Certificate.pdf" download><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg> Certificate</a>
+              </div>
+            </div>
+          </div>
+        </article>
+        <article class="paper-card reveal reveal-delay-2">
+          <a class="paper-thumb" href="certificates/TEMSMET-2026_Malaria-Parasite-Detection_Certificate.pdf" target="_blank" rel="noopener" aria-label="Open certificate for A Deployable Deep Learning Approach for Rapid and Accurate Malaria Parasite Detection">
+            <img src="certificates/previews/TEMSMET-2026_Malaria-Parasite-Detection_Certificate.jpg" alt="Certificate of presentation — IEEE TEMSMET 2026" loading="lazy" width="600" height="375" />
+          </a>
+          <div class="paper-body">
+            <div class="paper-venue">IEEE TEMSMET 2026 <span>29–30 Oct 2026</span> <span>Symbiosis International University, Hyderabad</span> <span>Paper 1087</span></div>
+            <h3 class="paper-title">A Deployable Deep Learning Approach for Rapid and Accurate Malaria Parasite Detection</h3>
+            <p class="paper-authors">Mridul Sikder, <strong>Amlan Sarkar</strong>, Dipan Baral, Sayon Chakraborty</p>
+            <div class="paper-foot">
+              <div class="project-stack"><span class="project-tag">Microscopy</span><span class="project-tag">Deployable AI</span><span class="project-tag">Deep Learning</span><span class="project-tag">Healthcare</span></div>
+              <div class="paper-actions">
+                <a class="paper-btn" href="certificates/TEMSMET-2026_Malaria-Parasite-Detection_Certificate.pdf" target="_blank" rel="noopener"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg> View</a>
+                <a class="paper-btn primary" href="certificates/TEMSMET-2026_Malaria-Parasite-Detection_Certificate.pdf" download><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg> Certificate</a>
+              </div>
+            </div>
+          </div>
+        </article>
+        <article class="paper-card reveal reveal-delay-3">
+          <a class="paper-thumb" href="certificates/TEMSMET-2026_Corn-Leaf-Diseases_Certificate.pdf" target="_blank" rel="noopener" aria-label="Open certificate for Trustworthy Automated Classification of Corn Leaf Diseases Using Deep Learning">
+            <img src="certificates/previews/TEMSMET-2026_Corn-Leaf-Diseases_Certificate.jpg" alt="Certificate of presentation — IEEE TEMSMET 2026" loading="lazy" width="600" height="375" />
+          </a>
+          <div class="paper-body">
+            <div class="paper-venue">IEEE TEMSMET 2026 <span>29–30 Oct 2026</span> <span>Symbiosis International University, Hyderabad</span> <span>Paper 1086</span></div>
+            <h3 class="paper-title">Trustworthy Automated Classification of Corn Leaf Diseases Using Deep Learning</h3>
+            <p class="paper-authors">Mridul Sikder, Dipan Baral, Sayon Chakraborty, <strong>Amlan Sarkar</strong></p>
+            <div class="paper-foot">
+              <div class="project-stack"><span class="project-tag">Trustworthy AI</span><span class="project-tag">Agriculture</span><span class="project-tag">Computer Vision</span></div>
+              <div class="paper-actions">
+                <a class="paper-btn" href="certificates/TEMSMET-2026_Corn-Leaf-Diseases_Certificate.pdf" target="_blank" rel="noopener"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg> View</a>
+                <a class="paper-btn primary" href="certificates/TEMSMET-2026_Corn-Leaf-Diseases_Certificate.pdf" download><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg> Certificate</a>
+              </div>
+            </div>
+          </div>
+        </article>
+        <article class="paper-card reveal reveal-delay-3">
+          <a class="paper-thumb" href="certificates/TEMSMET-2026_Border-Surveillance-Radar_Certificate.pdf" target="_blank" rel="noopener" aria-label="Open certificate for Border Surveillance with Radar-Based Suspicious Activity Recognition via Transfer Learning">
+            <img src="certificates/previews/TEMSMET-2026_Border-Surveillance-Radar_Certificate.jpg" alt="Certificate of presentation — IEEE TEMSMET 2026" loading="lazy" width="600" height="375" />
+          </a>
+          <div class="paper-body">
+            <div class="paper-venue">IEEE TEMSMET 2026 <span>29–30 Oct 2026</span> <span>Symbiosis International University, Hyderabad</span> <span>Paper 801</span></div>
+            <h3 class="paper-title">Border Surveillance with Radar-Based Suspicious Activity Recognition via Transfer Learning</h3>
+            <p class="paper-authors">Mridul Sikder, <strong>Amlan Sarkar</strong>, Kamrul Kader Mehadi Khan, Kumar Madhurjha Dev</p>
+            <div class="paper-foot">
+              <div class="project-stack"><span class="project-tag">Radar</span><span class="project-tag">Transfer Learning</span><span class="project-tag">Activity Recognition</span></div>
+              <div class="paper-actions">
+                <a class="paper-btn" href="certificates/TEMSMET-2026_Border-Surveillance-Radar_Certificate.pdf" target="_blank" rel="noopener"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg> View</a>
+                <a class="paper-btn primary" href="certificates/TEMSMET-2026_Border-Surveillance-Radar_Certificate.pdf" download><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg> Certificate</a>
+              </div>
+            </div>
+          </div>
+        </article>
+        <article class="paper-card reveal reveal-delay-3">
+          <a class="paper-thumb" href="certificates/TEMSMET-2026_Fraudulent-Phone-Calls_Certificate.pdf" target="_blank" rel="noopener" aria-label="Open certificate for Identifying Fraudulent Phone Calls Using Random Forest and Audio Signal Processing">
+            <img src="certificates/previews/TEMSMET-2026_Fraudulent-Phone-Calls_Certificate.jpg" alt="Certificate of presentation — IEEE TEMSMET 2026" loading="lazy" width="600" height="375" />
+          </a>
+          <div class="paper-body">
+            <div class="paper-venue">IEEE TEMSMET 2026 <span>29–30 Oct 2026</span> <span>Symbiosis International University, Hyderabad</span> <span>Paper 803</span></div>
+            <h3 class="paper-title">Identifying Fraudulent Phone Calls Using Random Forest and Audio Signal Processing</h3>
+            <p class="paper-authors">Mridul Sikder, <strong>Amlan Sarkar</strong>, Kumar Madhurjha Dev, Kamrul Kader Mehadi Khan</p>
+            <div class="paper-foot">
+              <div class="project-stack"><span class="project-tag">Audio Signal Processing</span><span class="project-tag">Random Forest</span><span class="project-tag">Fraud Detection</span></div>
+              <div class="paper-actions">
+                <a class="paper-btn" href="certificates/TEMSMET-2026_Fraudulent-Phone-Calls_Certificate.pdf" target="_blank" rel="noopener"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg> View</a>
+                <a class="paper-btn primary" href="certificates/TEMSMET-2026_Fraudulent-Phone-Calls_Certificate.pdf" download><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg> Certificate</a>
+              </div>
+            </div>
+          </div>
+        </article>
+        <article class="paper-card reveal reveal-delay-3">
+          <a class="paper-thumb" href="certificates/ICEC2NT-2026_Breast-Cancer-MRI_Certificate.pdf" target="_blank" rel="noopener" aria-label="Open certificate for Hybrid Transfer Learning and Machine Learning for Breast Cancer Detection in MRI Scans">
+            <img src="certificates/previews/ICEC2NT-2026_Breast-Cancer-MRI_Certificate.jpg" alt="Certificate of presentation — ICEC2NT 2026" loading="lazy" width="600" height="375" />
+          </a>
+          <div class="paper-body">
+            <div class="paper-venue">ICEC2NT 2026 <span>3–4 Sep 2026</span> <span>DY Patil College of Engineering, Pune</span></div>
+            <h3 class="paper-title">Hybrid Transfer Learning and Machine Learning for Breast Cancer Detection in MRI Scans</h3>
+            <p class="paper-authors">Presented by <strong>Amlan Sarkar</strong></p>
+            <div class="paper-foot">
+              <div class="project-stack"><span class="project-tag">Medical Imaging</span><span class="project-tag">MRI</span><span class="project-tag">Transfer Learning</span><span class="project-tag">Machine Learning</span></div>
+              <div class="paper-actions">
+                <a class="paper-btn" href="certificates/ICEC2NT-2026_Breast-Cancer-MRI_Certificate.pdf" target="_blank" rel="noopener"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg> View</a>
+                <a class="paper-btn primary" href="certificates/ICEC2NT-2026_Breast-Cancer-MRI_Certificate.pdf" download><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg> Certificate</a>
+              </div>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <div class="research-all reveal">
+        <p><strong>All 7 certificates of presentation</strong> in one archive (PDF, ~2.4 MB).</p>
+        <a href="certificates/Amlan_Sarkar_Research_Certificates.zip" download class="btn btn-cv"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg> Download .zip</a>
+      </div>
+    </div>
+  </section>
+
+  <hr class="divider" />
 
   <!-- ABOUT -->
   <section id="about" class="section" aria-label="About Amlan Sarkar">
@@ -896,6 +1116,7 @@
     <div class="footer-inner">
       <div class="footer-logo">Amlan<span>.</span></div>
       <ul class="footer-links" role="list">
+        <li><a href="#research">Research</a></li>
         <li><a href="#about">About</a></li>
         <li><a href="#skills">Skills</a></li>
         <li><a href="#projects">Projects</a></li>
